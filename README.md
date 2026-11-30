@@ -27,8 +27,20 @@ I build hands-on projects end to end: UI automation, REST API testing, test case
 
 ## Education
 
+**Fundamentos de Testes de Software** - LumeStack, Aug 2026
+[Certificate](https://cert.hub.la/01a0491b-09c1-8c5d-8101-36f191dd0b67)
+
 **The Complete 2026 Software Testing Bootcamp** — Udemy, Sep 2026  
 [Certificate](https://www.udemy.com/certificate/UC-53904707-bf0a-42d7-9eba-fa82760f9506/)
+
+**Testes de API** - LumeStack, Oct 2026
+[Certificate](https://cert.hub.la/01a17d2e-0522-8c5d-8101-2b265d917fd9)
+
+**Banco de Dados** - LumeStack, Oct 2026
+[Certificate](https://cert.hub.la/01a187db-0f0c-8c5d-8101-1c7830dc7c66)
+
+**Lógica de Programação para QA** - LumeStack, Oct 2026
+[Certificate](https://cert.hub.la/01a1a185-cb67-8c5d-8101-ea4c16dec81f)
 
 ## Contact
   
